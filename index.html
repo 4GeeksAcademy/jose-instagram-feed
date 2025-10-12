@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title> Instagram Feed</title>
+
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+  <script src="https://kit.fontawesome.com/76eb885801.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+  
+    <div class="container-fluid d-flex justify-content-between">
+      <div class=" d-flex flex-row flex-nowrap">
+      <i class="fa-brands fa-instagram fa-3x"></i>
+        <h1>Instagram</h1>
+       </div>
+         <div class=" d-flex flex-row align-items-center">
+          <div><button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#exampleModal" data-bs-whatever="@mdo">
+  Create a new post
+</button>
+
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Create a new post</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form>
+          <div class="mb-3">
+            <label for="message-text" class="col-form-label">Caption:</label>
+            <textarea class="form-control" id="message-text"></textarea>
+             
+             <div class="mb-3">
+            <i class="fa-solid fa-location-dot"></i>
+       
+             <i class="fa-solid fa-camera"></i>
+          </div>
+           </div>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-success">Create post</button>
+       
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+          <div class="dropdown ms-3">
+  <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+    <i class="fa-solid fa-gear"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-dark">
+    <li><a class="dropdown-item active" href="#">Profile</a></li>
+    <li><a class="dropdown-item" href="#">Accesibility</a></li>
+    <li><a class="dropdown-item" href="#">Privacy and security</a></li>
+    <li><hr class="dropdown-divider"></li>
+    <li><a class="dropdown-item text-danger" href="#">logout</a></li>
+  </ul>
+</div>
+        </div>
+        </div>
+
+
+
+
+
+
+
+    </div>
+   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <ul class="nav nav-pills justify-content-center">
+    <li class="nav-item" role="presentation">
+      <button class="nav-link active" id="pills-home-tab" data-bs-toggle="pill" data-bs-target="#pills-home"
+        type="button" role="tab" aria-controls="pills-home" aria-selected="true"><i class="fa-solid fa-table-cells"></i></button>
+    </li>
+    <button class="nav-link" id="pills-profile-tab" data-bs-toggle="pill" data-bs-target="#pills-profile"
+        type="button" role="tab" aria-controls="pills-profile" aria-selected="false"><i class="fa-solid fa-square"></i></button>
+    </li>
+  </ul>
+  <div class="tab-content" id="pills-tabContent">
+    <div class="tab-pane fade show active" id="pills-home" role="tabpanel" aria-labelledby="pills-home-tab"
+      tabindex="0">
+<div>
+
+  <div class="container">
+  <div class="row ">
+        <div class="col mb-3 g-4 ">
+        <img src="https://images.unsplash.com/photo-1758944967067-bf0177898364?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=987" class="img-fluid w-100 h-100 object-fit-cover" alt="Image only card">
+        </div>
+         <div class="col mb-3 g-4 ">
+         <img src="https://images.unsplash.com/photo-1760044567431-423934a340fa?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=987" class="img-fluid w-100 h-100 object-fit-cover" alt="Image only card">
+         </div>
+         <div class="col mb-3 g-4 ">
+         <img src="https://images.unsplash.com/photo-1757711990497-4bd910fbe3cb?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=987" class="img-fluid w-100 h-100 object-fit-cover" alt="Image only card">
+          </div>
+          </div>
+        
+
+
+
+      <div class="row ">
+           <div class="col mb-3 g-4 ">
+     
+       <img src="https://images.unsplash.com/photo-1759009313429-3c72567e6b7c?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=987" class="img-fluid w-100 h-100 object-fit-cover" alt="Image only card">
+      </div>
+       <div class="col mb-3 g-4 ">
+      <img src="https://images.unsplash.com/photo-1760044567431-423934a340fa?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=987" class="img-fluid w-100 h-100 object-fit-cover" alt="Image only card">
+      </div>
+       <div class="col mb-3 g-4 ">
+      <img src="https://images.unsplash.com/photo-1757711990497-4bd910fbe3cb?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=987" class="img-fluid w-100 h-100 object-fit-cover" alt="Image only card">
+      </div>
+        </div>
+        
+
+
+
+
+       <div class="row ">
+          <div class="col mb-3 g-4 ">
+       <img src="https://images.unsplash.com/photo-1759852909538-57985f691821?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1065" class="img-fluid w-100 h-100 object-fit-cover" alt="Image only card">
+      </div>
+       <div class="col mb-3 g-4 ">
+      <img src="https://images.unsplash.com/photo-1760044567431-423934a340fa?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=987" class="img-fluid w-100 h-100 object-fit-cover" alt="Image only card">
+      </div>
+       <div class="col mb-3 g-4 ">
+      <img src="https://images.unsplash.com/photo-1757711990497-4bd910fbe3cb?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=987" class="img-fluid w-100 h-100 object-fit-cover" alt="Image only card">
+      </div>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <div class="tab-pane fade" id="pills-profile" role="tabpanel" aria-labelledby="pills-profile-tab" tabindex="0">
+    
+    
+
+    <div class="container py-4">
+      <div class="card mb-4 mx-auto" style="width: 35rem;">
+  <div class="card-header d-flex justify-content-between">
+    <h6>New fashion trend</h6>
+    <p>0/26</p>
+  </div>
+  <img src="https://images.unsplash.com/photo-1760126130338-4e6c9043ee2d?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1064" 
+       class="card-img-top" 
+       alt="...">
+  <div class="card-body">
+    <h5 class="card-title">500 Likes</h5>
+    <p class="card-text">New fashion trends to look out for 2026</p>
+  </div>
+</div>
+
+<div class="card mb-4 mx-auto" style="width: 35rem;">
+  <div class="card-header d-flex justify-content-between">
+    <h6>Natures beauty</h6>
+    <p>0/26</p>
+  </div>
+  <img src="https://plus.unsplash.com/premium_photo-1729412405215-57501267da3b?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1035" 
+       class="card-img-top" 
+       alt="...">
+  <div class="card-body">
+    <h5 class="card-title">223 Likes</h5>
+    <p class="card-text">What a wonderful place to be in 2026.</p>
+  </div>
+</div>
+
+
+<div class="card mb-4 mx-auto" style="width: 35rem;">
+  <div class="card-header d-flex justify-content-between">
+    <h6>Wedding day</h6>
+    <p>0/26</p>
+  </div>
+  <img src="https://images.unsplash.com/photo-1760015131516-a348939b0275?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1560" 
+       class="card-img-top" 
+       alt="...">
+  <div class="card-body">
+    <h5 class="card-title ">100 Likes</h5>
+    <p class="card-text">This is the comment section of the instagram feed.</p>
+  </div>
+</div>
+  </div>
+</div>
+
+
+
+  
+           
+
+
+
+
+          
+
+
+
+
+
+
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
